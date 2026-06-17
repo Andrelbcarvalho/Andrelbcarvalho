@@ -1,10 +1,10 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=2F81F7&center=true&vCenter=true&width=600&lines=Ol%C3%A1%2C+sou+Andr%C3%A9+Carvalho+%F0%9F%91%8B;Analista+de+BI+%26+Engenheiro+de+Dados;Power+BI+%C2%B7+Python+%C2%B7+SQL+%C2%B7+Azure;Transformando+dados+em+decis%C3%B5es" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=2F81F7&center=true&vCenter=true&width=700&lines=Ol%C3%A1%2C+sou+Andr%C3%A9+Carvalho+%F0%9F%91%8B;Cientista+%26+Engenheiro+de+Dados;Visualiza%C3%A7%C3%A3o+de+Dados+no+Power+BI;Automa%C3%A7%C3%A3o+%26+Intelig%C3%AAncia+Artificial;Dados+que+geram+decis%C3%B5es" alt="Typing SVG" />
 
 <br/>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/andrelbcarvalho)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/andrelbretas)
 [![Gmail](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:andrecarvalho@outlook.com.br)
 [![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Andrelbcarvalho)
 
@@ -14,7 +14,7 @@
 
 ## 👨‍💻 Sobre mim
 
-Sou **Analista de BI e Engenheiro de Dados** com mais de **8 anos de experiência** em processos corporativos e análise de dados. Atuo no ciclo completo do dado — da **extração automatizada via APIs REST/JSON** à criação de **dashboards estratégicos em Power BI** — transformando dados brutos em inteligência acionável para tomada de decisão.
+Sou **Cientista e Engenheiro de Dados** com foco em **visualização de dados no Power BI**, **automação de processos** e **aplicações de inteligência artificial** voltadas à tomada de decisão. Com mais de 8 anos de experiência em ambientes corporativos, atuo no ciclo completo do dado — da extração automatizada via APIs REST/JSON à entrega de insights estratégicos para gestão executiva.
 
 - 🎓 Cursando **Ciência de Dados e Big Data** — PUC Minas *(2025–2026)*
 - 📊 Especialista em **Power BI, DAX avançado e modelagem Star Schema**
